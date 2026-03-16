@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrightPath Consulting</title>
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f7fa;color:#333}
+header{position:fixed;top:0;width:100%;background:#0b2a4a;color:white;display:flex;justify-content:space-between;align-items:center;padding:15px 40px;z-index:1000}
+header nav a{color:white;margin:0 15px;text-decoration:none;font-weight:600}
+header nav a:hover{color:#c7d6f2}
+section{padding:100px 40px;min-height:100vh}
+.hero{background:white;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero h1{font-size:48px;color:#0b2a4a}
+.btn{background:#0b2a4a;color:white;padding:12px 24px;border:none;border-radius:6px;text-decoration:none;font-weight:600;transition:0.3s}
+.btn:hover{background:#163e68;transform:translateY(-2px)}
+.about{background:#eef2f7}
+.services{background:white}
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#f5f7fa;padding:25px;border-radius:10px;transition:0.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 10px 20px rgba(0,0,0,0.1)}
+.contact{background:#eef2f7}
+form{display:flex;flex-direction:column;max-width:500px}
+input,textarea{margin:10px 0;padding:10px;border:1px solid #ccc;border-radius:6px}
+footer{text-align:center;padding:20px;background:#0b2a4a;color:white}
+@media(max-width:768px){header{flex-direction:column}header nav{margin-top:10px}}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+
+<header>
+<div><strong>BrightPath Consulting</strong></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<h1>Helping Businesses Grow Smarter</h1>
+<p>BrightPath Consulting helps companies strengthen their marketing strategy and build a powerful digital presence.</p>
+<a href="#services" class="btn">Explore Our Services</a>
+</section>
+
+<section id="about" class="about">
+<h2>About BrightPath Consulting</h2>
+<p>BrightPath Consulting was founded with a simple mission: help businesses navigate the complex world of modern marketing. Our team works with companies of all sizes to develop clear strategies, improve digital visibility, and drive measurable growth.</p>
+<p>We combine market research, digital marketing expertise, and strategic planning to deliver results. Our consultants focus on practical solutions that align with each client’s goals and industry.</p>
+</section>
+
+<section id="services" class="services">
+<h2>Our Services</h2>
+<div class="service-grid">
+<div class="card">
+<h3>Marketing Strategy Development</h3>
+<p>We analyze your current marketing approach and create a comprehensive strategy designed to increase brand awareness, generate leads, and improve customer engagement.</p>
+</div>
+<div class="card">
+<h3>Digital Presence Optimization</h3>
+<p>Our team helps businesses strengthen their online presence through website improvements, search engine visibility, and consistent brand messaging across digital platforms.</p>
+</div>
+<div class="card">
+<h3>Market Research & Insights</h3>
+<p>We provide detailed market research that identifies customer behavior, competitive trends, and growth opportunities so businesses can make informed decisions.</p>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+<p>Email: contact@brightpathconsulting.com</p>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="How can we help?"></textarea>
+<button class="btn" type="submit">Send Message</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 BrightPath Consulting. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
